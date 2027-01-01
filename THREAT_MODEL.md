@@ -1,2 +1,2 @@
 # Threat Model
-ACCOUNT_LINES_AUDIT: misread fields, stale data, spoofed sources. Synthetic.
+VAULT_INFO_AUDIT: misread fields, stale data, spoofed sources. Synthetic.
